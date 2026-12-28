@@ -1,0 +1,9 @@
+{
+  "requests": [
+    {
+      "prompt": "A candid photograph of a busy city street corner on an overcast morning, shot at eye level on a phone camera, sharp focus across the whole frame. In the scene: a delivery cyclist weaving between two pedestrians, one pedestrian half hidden behind a thin metal sign post; a parked grey hatchback car partly blocked by a green trash bin and a stack of cardboard boxes; a red circular traffic sign with the words NO ENTRY and, below it on the same thin metal post, a small blue rectangular sign; a bus stop bench with one person sitting and another person standing behind it; two lampposts; a row of three street trees in concrete planters with low shrubs growing around their trunks; an orange traffic cone next to a bicycle leaning on a metal railing; a shop front with a striped awning and a sign reading PHARMACY; two air conditioner units mounted under the upper windows; a distant row of small shop signs further down the street. Natural daylight, realistic colors, everyday street clutter, dense and unposed, documentary style.",
+      "aspect_ratio": "4:3",
+      "output_file": "practice-street-02"
+    }
+  ]
+}

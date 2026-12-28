@@ -1,2 +1,54 @@
-# llm-data-annotation-practice
-大模型数据标注与评测练习作品集（图片矩形框标注）
+# av-eval-starter · 大模型数据标注与评测练习
+
+标注人：Eli Wu
+
+面向大模型数据标注 / 评测岗位的练习作品集。目前包含第一份完整作品：**图片矩形框标注**。
+
+## 作品一：图片矩形框标注（practice-street-01）
+
+| 项目 | 内容 |
+|---|---|
+| 素材 | AI 生成的街景实拍风格图（生成提示词见 `assets/image-request-01.json`） |
+| 工具 | Labelme 7.11.1 |
+| 标注时规范 | `guideline/bbox-v0.md` |
+| 标注结果 | `annotations/practice-street-01.json`（26 个框） |
+| 犹豫记录 | `annotations/notes.md`（9 条已标注但犹豫、4 条决定不标、6 条规范缺口） |
+| 复查报告 | `review/round1-review.md` |
+
+### 验收结果
+
+- 26 个框，11 个类别全部在类别表内
+- description 覆盖率 100%，格式统一为 `obj_id | 依据 | 置信度`
+- 置信度分布：high 17 / mid 8 / low 1
+- 坐标合法、无越界、无低于 2% 门槛的框、无重复框
+- 犹豫记录 13 条，满足不少于 3 条的验收要求
+
+### 过程中发现并改掉的问题
+
+1. 7 处框的位置或类别错误：货车框画到画面边缘、把右侧深色车包进去；深色车只框了上半截；右上角树框下边多画约 9% 图高；灌木与花盆误标为 tree / trash_bin。
+2. 把置信度拼进类别名（`other 置信度 low`），属于非法类别；改为 label 只放类别、置信度写进 description。
+3. 依据全空、obj_id 缺失：统一为 description 三段式格式。
+4. 编辑形状未结束时保存按钮为灰、改动不落盘：按 Esc 或点空白处结束编辑后再保存。
+
+## 规范演进
+
+- `guideline/bbox-v0.md`：阶段一首版，用于第一张图。
+- `guideline/bbox-v1.md`：第二张图起启用。坐标改为像素、新增 shrub / awning / sign_post / air_conditioner、明确假人与海报不算 person、明确 other 使用规则、强制 description 三段式、新增跨图一致性检查。
+- `guideline/v0.md`：视频人工评测规范（后续练习用）。
+- `guideline/image-v0.md`：图片标注完整版规范，含文字标注与质量评分（本阶段未启用）。
+
+## 目录结构
+
+```
+guideline/     标注规范（v0 / v1）
+annotations/   标注结果与犹豫记录
+review/       复查报告
+assets/       练习素材的生成提示词记录
+docs/         自学入口手册
+```
+
+## 说明
+
+- 练习素材为 AI 生成，不是真实照片；练习图本身未随仓库上传（生成提示词已保留）。
+- 第二张图（更难的街景）标注进行中，标注时使用 `guideline/bbox-v1.md`。
+- `docs/handbook.md` 是自学入口手册：工具、评测框架、数据集、练习计划。

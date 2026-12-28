@@ -1,0 +1,9 @@
+{
+  "requests": [
+    {
+      "prompt": "A candid photograph of a city sidewalk on a bright morning, shot at eye level on a phone camera, sharp focus across the whole frame. In the scene: a cyclist riding past, two pedestrians waiting at a crosswalk, a parked white delivery van, a red octagonal street sign with the word STOP, a person sitting on a wooden bench, a bicycle leaning against a lamppost, a small tree in a concrete planter, a green trash bin, an orange traffic cone, and a shop awning with a sign reading BAKERY. Natural daylight, realistic colors, everyday street clutter, unposed, documentary style.",
+      "aspect_ratio": "4:3",
+      "output_file": "practice-street-01"
+    }
+  ]
+}
