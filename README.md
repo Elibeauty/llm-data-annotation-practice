@@ -8,7 +8,7 @@
 
 | 项目 | 内容 |
 |---|---|
-| 素材 | AI 生成的街景实拍风格图（生成提示词见 `assets/image-request-01.json`） |
+| 素材 | `assets/practice-street-01.jpg`（AI 生成，提示词见 `assets/image-request-01.json`） |
 | 工具 | Labelme 7.11.1 |
 | 标注时规范 | `guideline/bbox-v0.md` |
 | 标注结果 | `annotations/practice-street-01.json`（26 个框） |
@@ -34,7 +34,7 @@
 
 | 项目 | 内容 |
 |---|---|
-| 素材 | AI 生成街景，遮挡更多、含远处小目标与招牌文字（提示词见 `assets/image-request-02.json`） |
+| 素材 | `assets/practice-street-02.jpg`（AI 生成，遮挡更多、含远处小目标与招牌文字；提示词见 `assets/image-request-02.json`） |
 | 工具 | Labelme 7.11.1 |
 | 规范 | `guideline/bbox-v1.md` + 任务卡 `guideline/task-street-02.md` |
 | 标注结果 | `annotations/practice-street-02.json`（41 个框） |
@@ -76,11 +76,11 @@
 guideline/     标注规范（v0 / v1）与任务卡
 annotations/   标注结果与犹豫记录
 review/       复查报告
-assets/       练习素材的生成提示词记录
+assets/       练习图与生成提示词
 docs/         自学入口手册
 ```
 
 ## 说明
 
-- 练习素材为 AI 生成，不是真实照片；练习图本身未随仓库上传（生成提示词已保留）。
+- 练习素材为 AI 生成，不是真实照片；两张练习图在 `assets/` 目录，生成提示词同目录。
 - `docs/handbook.md` 是自学入口手册：工具、评测框架、数据集、练习计划。
