@@ -67,6 +67,7 @@
 - `guideline/bbox-v0.md`：阶段一首版，用于第一张图。
 - `guideline/bbox-v1.md`：第二张图起启用。坐标改为像素、新增 shrub / awning / sign_post / air_conditioner、明确假人与海报不算 person、明确 other 使用规则、强制 description 三段式、新增跨图一致性检查。
 - `guideline/task-street-02.md`：第二张图任务卡，含 15 类封闭集、三条判据、易混速查、自检与一致性自查。
+- `guideline/bbox-v2.md`：第三张图起启用。新增「同类框高重叠：重复还是前后遮挡」判据（四条判据 + 三种处理 + 两个已验证示例）；自检清单、验收标准与跨图一致性各增加相应条目。
 - `guideline/v0.md`：视频人工评测规范（后续练习用）。
 - `guideline/image-v0.md`：图片标注完整版规范，含文字标注与质量评分（本阶段未启用）。
 
