@@ -1,0 +1,748 @@
+{
+  "version": "7.11.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "person",
+      "points": [
+        [
+          1408.1520627529617,
+          1548.2150436692568
+        ],
+        [
+          2040.1136543482141,
+          2735.1766458788106
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_1 | 骑自行车带头盔的人 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "person",
+      "points": [
+        [
+          2337.179828652831,
+          1659.3729967022882
+        ],
+        [
+          2626.3682013126554,
+          2733.4391858669264
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_2 | 骑自行车人右边第一个人的背影 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "person",
+      "points": [
+        [
+          2340.615260949056,
+          1631.731587422316
+        ],
+        [
+          2529.7219881516094,
+          1845.5773759304443
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_3 | 被背影遮挡的人 | mid",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "person",
+      "points": [
+        [
+          3163.0064186195464,
+          1950.5752434667966
+        ],
+        [
+          3597.608347955797,
+          2734.4856106468114
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_4 | 坐在车站长椅上的人 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "person",
+      "points": [
+        [
+          3210.0955337143564,
+          1702.8687285907017
+        ],
+        [
+          3573.2049323343354,
+          2712.826592089576
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_5 | 画面中部偏右位置的人的背影 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "person",
+      "points": [
+        [
+          3629.2775054451363,
+          1721.5661675822257
+        ],
+        [
+          3800.3580850243934,
+          2066.9258326717086
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_6 | 站在商店前人的背影 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "person",
+      "points": [
+        [
+          3977.815932601816,
+          1715.3073627666895
+        ],
+        [
+          4087.1969378954204,
+          1828.5186776319474
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_7 | 被车遮挡戴帽子的人的后脑勺 | mid",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "person",
+      "points": [
+        [
+          4278.680829023866,
+          1712.6068832666379
+        ],
+        [
+          4393.884907909961,
+          1802.0313244376373
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_8 | 被车遮挡只留头部正面的人 | mid",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "bicycle",
+      "points": [
+        [
+          421.7720463868237,
+          2079.24789259547
+        ],
+        [
+          1026.5632303004481,
+          3068.5326500550254
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_9 | 停靠在路灯杆上的自行车 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "bicycle",
+      "points": [
+        [
+          991.2428265840946,
+          1901.00327664474
+        ],
+        [
+          2223.3133216295387,
+          2866.479693612736
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_10 | 带有黄色盒子的自行车 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "vehicle",
+      "points": [
+        [
+          3560.7836896392205,
+          1826.7664104407015
+        ],
+        [
+          4721.339667426909,
+          2723.122043257228
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_11 | 被绿色垃圾桶挡在前面的汽车 | mid",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "vehicle",
+      "points": [
+        [
+          4208.348076183058,
+          1794.5864787401722
+        ],
+        [
+          4736.0,
+          2600.3649493669823
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_12 | 画面最右侧被遮挡的汽车 | mid",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "traffic_sign",
+      "points": [
+        [
+          2875.6879944825164,
+          579.7044692620582
+        ],
+        [
+          3391.498614635545,
+          1116.753366535926
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_13 | 有红色牌面的交通标志牌 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "traffic_sign",
+      "points": [
+        [
+          3074.166741749033,
+          1172.918934039968
+        ],
+        [
+          3193.903800162584,
+          1303.6693172597136
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_14 | 蓝色牌面的交通指示牌 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "sign_post",
+      "points": [
+        [
+          2610.2214755097752,
+          1094.583376470528
+        ],
+        [
+          2780.7249443640276,
+          2922.580283619307
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_15 | 路牌立杆 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "sign_post",
+      "points": [
+        [
+          2878.220342485676,
+          549.6268642056615
+        ],
+        [
+          3408.3411178641068,
+          3007.1033707436372
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_16 | 交通指示牌立杆 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "bench",
+      "points": [
+        [
+          2871.578901496257,
+          2195.9158570899817
+        ],
+        [
+          3483.4992953918468,
+          2705.3239370086058
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_17 | 坐着人的长椅 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "lamppost",
+      "points": [
+        [
+          782.4395790405099,
+          1.6602024276050429
+        ],
+        [
+          1132.88309657211,
+          3077.268522491562
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_18 | 最左侧路灯杆 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "lamppost",
+      "points": [
+        [
+          3983.1124443548533,
+          191.27573168306276
+        ],
+        [
+          4298.055309691215,
+          2749.090555327366
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_19 | 偏右侧的路灯杆含灯罩 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "lamppost",
+      "points": [
+        [
+          4586.312960692393,
+          413.74011475309203
+        ],
+        [
+          4734.646439481247,
+          1807.0093180009555
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_20 | 最右侧路灯杆 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "tree",
+      "points": [
+        [
+          1403.2231909471584,
+          7.680501453984675
+        ],
+        [
+          3232.1279209649942,
+          2934.883672502583
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_21 | 最左边的树 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "tree",
+      "points": [
+        [
+          2714.95556650838,
+          21.608415471363003
+        ],
+        [
+          4007.7670022724087,
+          2730.862427719717
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_22 | 被交通指示牌挡住树干的树 | mid",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "tree",
+      "points": [
+        [
+          3358.8647715004868,
+          4.980922922314448
+        ],
+        [
+          4574.176802337628,
+          1876.8400086918593
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_23 | 最右侧的一棵树 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "shrub",
+      "points": [
+        [
+          1418.393388890615,
+          2844.173055823362
+        ],
+        [
+          2941.4334822626624,
+          3165.948482753154
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_24 | 前景的灌木丛 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "shrub",
+      "points": [
+        [
+          2510.647640819496,
+          2623.1659673589247
+        ],
+        [
+          3676.268314613503,
+          2890.5914725227894
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_25 | 中景的灌木丛 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "trash_bin",
+      "points": [
+        [
+          3776.27217066281,
+          2135.712866826185
+        ],
+        [
+          4117.5896793528345,
+          2747.848271401288
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_26 | 绿色垃圾箱 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "traffic_cone",
+      "points": [
+        [
+          42.15780947532551,
+          2625.2921840785593
+        ],
+        [
+          454.04660119680045,
+          3308.7155739501577
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_27 | 画面最左侧的交通锥 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "signboard",
+      "points": [
+        [
+          6.418256525071627,
+          738.382350743065
+        ],
+        [
+          868.8977622804621,
+          982.5867025194652
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_28 | 红标白字的遮阳篷文字 | high ",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "signboard",
+      "points": [
+        [
+          984.8601887647751,
+          739.4812942161343
+        ],
+        [
+          1830.186620310084,
+          1138.302214638285
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_29 | 绿底白字的店名 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "signboard",
+      "points": [
+        [
+          2060.84529927713,
+          1046.9226758450225
+        ],
+        [
+          2269.955130141817,
+          1314.443741310893
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_30 | 被树叶遮挡的蓝底白字招牌 | mid",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "signboard",
+      "points": [
+        [
+          2335.65283777096,
+          1029.7696016349407
+        ],
+        [
+          2643.165889626353,
+          1295.7855923442164
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_31 | 黄底灰字招牌 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "signboard",
+      "points": [
+        [
+          3357.837498253922,
+          1381.216502337604
+        ],
+        [
+          3675.2410413669386,
+          1519.7550501708406
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_32 | 车站旁黑底白字招牌 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "signboard",
+      "points": [
+        [
+          3825.7246269509287,
+          1301.71033106859
+        ],
+        [
+          3992.9551554614745,
+          1449.0404266863811
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_33 | 白底红绿字招牌 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "signboard",
+      "points": [
+        [
+          4123.944439436235,
+          1300.4919372180132
+        ],
+        [
+          4467.555395374404,
+          1443.187358188512
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_34 | 路灯杆上的黄黑两色牌子 | low",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "signboard",
+      "points": [
+        [
+          4439.221765829618,
+          1416.0482324188006
+        ],
+        [
+          4628.455053877051,
+          1539.7988235166047
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_35 | 白底蓝字招牌 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "awning",
+      "points": [
+        [
+          5.03263214598428,
+          295.53202117163744
+        ],
+        [
+          896.0129979746721,
+          996.7057371408555
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_36 | 最左侧的遮阳篷 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "awning",
+      "points": [
+        [
+          525.6690475503171,
+          395.96589857997117
+        ],
+        [
+          1778.7990679063432,
+          845.1709882347993
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_37 | 未伸出的遮阳篷 | mid",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "air_conditioner",
+      "points": [
+        [
+          657.0405727331017,
+          42.99003304521142
+        ],
+        [
+          922.1248504978189,
+          353.4415641872894
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_38 | 最左侧的空调外机 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "air_conditioner",
+      "points": [
+        [
+          1182.2877727092255,
+          180.0235061218532
+        ],
+        [
+          1451.3855831581955,
+          498.8843438404615
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_39 | 左数第二个空调外机 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "other",
+      "points": [
+        [
+          3695.7387261472313,
+          2352.2047310208372
+        ],
+        [
+          3995.391943162628,
+          2761.537284663651
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_40 | 垃圾桶前的纸箱 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "other",
+      "points": [
+        [
+          4128.3163232530105,
+          2471.1056367918354
+        ],
+        [
+          4450.21120056031,
+          2757.8343229609172
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_41 | 车前的纸箱 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "practice-street-02.jpg",
+  "imageData": null,
+  "imageHeight": 3552,
+  "imageWidth": 4736
+}
