@@ -69,7 +69,7 @@
         ]
       ],
       "group_id": null,
-      "description": "obj_4 | 坐在车站长椅上的人 | high",
+      "description": "obj_4 | 坐在车站长椅上的人 | mid",
       "shape_type": "rectangle",
       "flags": {},
       "mask": null
@@ -87,7 +87,7 @@
         ]
       ],
       "group_id": null,
-      "description": "obj_5 | 画面中部偏右位置的人的背影 | high",
+      "description": "obj_5 | 画面中部偏右位置的人的背影 | mid",
       "shape_type": "rectangle",
       "flags": {},
       "mask": null
