@@ -1,0 +1,244 @@
+{
+  "version": "7.11.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "person",
+      "points": [
+        [
+          2343.5176089234533,
+          2092.197978299112
+        ],
+        [
+          3093.2710917789304,
+          3058.0283062688873
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_1 | 前景木质长椅上坐着的人 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "person",
+      "points": [
+        [
+          2272.084309798496,
+          1628.0394848970623
+        ],
+        [
+          2657.54376220771,
+          2379.3527329904814
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_2 | 被遮挡腿部的站着的人 | mid",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "bicycle",
+      "points": [
+        [
+          1293.4994458323908,
+          1959.0256171609594
+        ],
+        [
+          2212.6552798465555,
+          2521.4888082808534
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_3 | 黑色自行车 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "trash_bin",
+      "points": [
+        [
+          1463.138723356335,
+          1913.7331936693477
+        ],
+        [
+          1782.337768948701,
+          2495.3281887837366
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_4 | 被自行车和护栏遮挡的垃圾桶 | mid",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "trash_bin",
+      "points": [
+        [
+          1862.655806770792,
+          1853.869798714436
+        ],
+        [
+          2036.7966852346176,
+          2142.3276484147186
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_5 | 中景左侧被自行车把手遮挡的垃圾桶 | mid",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "lamppost",
+      "points": [
+        [
+          2639.3596636742423,
+          4.71874947560304
+        ],
+        [
+          2900.4525181873523,
+          2508.6552968294377
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_6 | 路边黑色的路灯含白色灯罩 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "traffic_sign",
+      "points": [
+        [
+          4183.389042189724,
+          1045.200626365075
+        ],
+        [
+          4539.805270991195,
+          1348.2886791199712
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_7 | 红色三角形交通标志牌 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "tree",
+      "points": [
+        [
+          2867.697448190585,
+          7.522378131143093
+        ],
+        [
+          4727.608903184836,
+          2018.790292797014
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_8 | 右侧交通指示牌后的大树 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "shrub",
+      "points": [
+        [
+          3897.221480686925,
+          1999.1648922082336
+        ],
+        [
+          4486.358631761992,
+          2222.941844193381
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_9 | 右侧大树下花坛内低矮的灌木丛 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "bench",
+      "points": [
+        [
+          2230.306294058195,
+          2355.660096464791
+        ],
+        [
+          2970.2075888917398,
+          3217.124360538899
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_10 | 商店前木质长椅 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "sign_post",
+      "points": [
+        [
+          4341.986409112809,
+          1351.1437162862267
+        ],
+        [
+          4418.876160458834,
+          2425.0183515882495
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_11 | 支撑红色三角标志牌的立杆 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "awning",
+      "points": [
+        [
+          10.740325851134287,
+          6.8010367326245325
+        ],
+        [
+          1442.6571366129313,
+          1299.2121725160746
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_12 | 商店橱窗上方的遮阳篷 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "signboard",
+      "points": [
+        [
+          513.8507709129783,
+          0.4407870307829634
+        ],
+        [
+          1031.7598167662359,
+          738.2087615212965
+        ]
+      ],
+      "group_id": null,
+      "description": "obj_13 | 画面左侧上方的商店牌 | high",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "practice-street-03.jpg",
+  "imageData": null,
+  "imageHeight": 3552,
+  "imageWidth": 4736
+}
