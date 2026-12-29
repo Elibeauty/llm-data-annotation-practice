@@ -70,7 +70,7 @@
 | 工具 | Labelme 7.11.1 |
 | 规范 | `guideline/bbox-v2.md` + 任务卡 `guideline/task-street-03.md` |
 | 标注结果 | `annotations/practice-street-03.json`（13 个框） |
-| 犹豫记录 | `annotations/notes-street-03.md`（3 条已标注但犹豫、2 条决定不标、2 条规范缺口） |
+| 犹豫记录 | `annotations/notes-street-03.md`（3 条已标注但犹豫、2 条决定不标、3 条规范缺口） |
 
 ### 验收结果
 
