@@ -1,0 +1,9 @@
+{
+  "requests": [
+    {
+      "prompt": "A candid photograph of a quiet street corner on a clear morning, shot at eye level on a phone camera, sharp focus across the whole frame. In the scene: a wooden bench with one person sitting on it and another person standing directly behind the bench, partly hidden by the seated person; a single black lamppost with a white globe lamp; one street tree in a concrete planter with a low shrub growing at its base; a red triangular traffic sign mounted on a thin metal post; one bicycle parked against a metal railing; a green trash bin; a small shop with a striped awning and a sign reading BOOKS; a shop window with a dressed mannequin; and one very small distant street sign far down the road. Few objects, plenty of empty pavement, natural daylight, realistic colors, unposed, documentary style.",
+      "aspect_ratio": "4:3",
+      "output_file": "practice-street-03"
+    }
+  ]
+}

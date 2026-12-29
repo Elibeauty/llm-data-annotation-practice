@@ -62,12 +62,37 @@
 4. 遮挡类框置信度原为 high（7 个），已降到 mid
 5. 两组高重叠框（obj_4/obj_5、obj_11/obj_12）经确认不是重复，已在 notes 说明，置信度降到 mid
 
+## 作品三：图片矩形框标注（practice-street-03，刻意做简单的街景）
+
+| 项目 | 内容 |
+|---|---|
+| 素材 | `assets/practice-street-03.jpg`（AI 生成，提示词见 `assets/image-request-03.json`） |
+| 工具 | Labelme 7.11.1 |
+| 规范 | `guideline/bbox-v2.md` + 任务卡 `guideline/task-street-03.md` |
+| 标注结果 | `annotations/practice-street-03.json`（13 个框） |
+| 犹豫记录 | `annotations/notes-street-03.md`（3 条已标注但犹豫、2 条决定不标、2 条规范缺口） |
+
+### 验收结果
+
+- 13 个框，11 类全部合法，other 0 个
+- description 覆盖率 100%，三段式，obj_id 与 shapes 数组序号一致
+- 置信度分布：high 10 / mid 3（77/23），与作品二（73/24/2）接近
+- 无低于 2% 门槛的框，坐标合法、无越界
+- v2 第 6 节判据首次实战验证：两组跨类别高重叠按判据一判断并记录
+
+### 过程中发现并改掉的问题
+
+1. obj_id 错位 1 处（#8 tree 写成 obj_7）→ 已对齐
+2. **为了控制框数故意不标 3 个物体**（sign_post / awning / signboard）→ 补标，框数 10 → 13；任务卡措辞同步修正为「框数是工作量参考，不是上限，标全优先」
+3. notes 补上两条规范缺口：跨类别高重叠、跨类别高重叠的限定条件
+
 ## 规范演进
 
 - `guideline/bbox-v0.md`：阶段一首版，用于第一张图。
 - `guideline/bbox-v1.md`：第二张图起启用。坐标改为像素、新增 shrub / awning / sign_post / air_conditioner、明确假人与海报不算 person、明确 other 使用规则、强制 description 三段式、新增跨图一致性检查。
 - `guideline/task-street-02.md`：第二张图任务卡，含 15 类封闭集、三条判据、易混速查、自检与一致性自查。
 - `guideline/bbox-v2.md`：第三张图起启用。新增「同类框高重叠：重复还是前后遮挡」判据（四条判据 + 三种处理 + 两个已验证示例）；自检清单、验收标准与跨图一致性各增加相应条目。
+- `guideline/task-street-03.md`：第三张图任务卡，含「标全优先于控制框数」规则与一致性自查。
 - `guideline/v0.md`：视频人工评测规范（后续练习用）。
 - `guideline/image-v0.md`：图片标注完整版规范，含文字标注与质量评分（本阶段未启用）。
 
@@ -83,5 +108,5 @@ docs/         自学入口手册
 
 ## 说明
 
-- 练习素材为 AI 生成，不是真实照片；两张练习图在 `assets/` 目录，生成提示词同目录。
+- 练习素材为 AI 生成，不是真实照片；练习图与生成提示词都在 `assets/` 目录。
 - `docs/handbook.md` 是自学入口手册：工具、评测框架、数据集、练习计划。
