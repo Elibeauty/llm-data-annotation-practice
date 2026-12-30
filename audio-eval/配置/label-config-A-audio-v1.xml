@@ -1,0 +1,57 @@
+<View>
+  <Header value="第一步：完整听两遍，判断类型"/>
+  <Audio name="audio" value="$audio"/>
+
+  <Header value="类型（单选）"/>
+  <Choices name="type" toName="audio" choice="single-radio" showInline="true" required="true">
+    <Choice value="语音"/>
+    <Choice value="音乐"/>
+    <Choice value="环境声"/>
+    <Choice value="其他"/>
+  </Choices>
+
+  <Header value="第二步：九个维度打分（1–5）"/>
+  <Header value="音质（整体技术质量）"/>
+  <Rating name="quality" toName="audio" maxRating="5" required="true"/>
+  <Header value="噪声 / 失真（只评噪声与失真的程度）"/>
+  <Rating name="noise_distortion" toName="audio" maxRating="5" required="true"/>
+  <Header value="清晰度"/>
+  <Rating name="clarity" toName="audio" maxRating="5" required="true"/>
+  <Header value="自然度 / 真实度（使用合成器不算合成感）"/>
+  <Rating name="naturalness" toName="audio" maxRating="5" required="true"/>
+  <Header value="音色（饱满度与通透感）"/>
+  <Rating name="timbre" toName="audio" maxRating="5" required="true"/>
+  <Header value="情绪强度（语音 / 环境声 / 其他不用改，不计入分析）"/>
+  <Rating name="emotion_intensity" toName="audio" maxRating="5" required="true"/>
+  <Header value="听感舒适度（不是“喜不喜欢听”）"/>
+  <Rating name="preference" toName="audio" maxRating="5" required="true"/>
+
+  <Header value="风格匹配（按主风格评；语音 / 环境声 / 其他选“不适用”）"/>
+  <Choices name="style_match" toName="audio" choice="single-radio" showInline="true" required="true">
+    <Choice value="1"/><Choice value="2"/><Choice value="3"/><Choice value="4"/><Choice value="5"/>
+    <Choice value="不适用"/>
+  </Choices>
+
+  <Header value="节奏（语音 / 环境声 / 其他选“不适用”）"/>
+  <Choices name="rhythm" toName="audio" choice="single-radio" showInline="true" required="true">
+    <Choice value="1"/><Choice value="2"/><Choice value="3"/><Choice value="4"/><Choice value="5"/>
+    <Choice value="不适用"/>
+  </Choices>
+
+  <Header value="情绪类别（单选；语音 / 环境声 / 其他选“不适用”）"/>
+  <Choices name="emotion" toName="audio" choice="single-radio" showInline="true" required="true">
+    <Choice value="平静"/><Choice value="欢快"/><Choice value="悲伤"/>
+    <Choice value="紧张"/><Choice value="庄重"/><Choice value="其他"/><Choice value="不适用"/>
+  </Choices>
+
+  <Header value="风格类别（最多选 2 个，主风格优先；语音 / 环境声 / 其他选“不适用”）"/>
+  <Choices name="style" toName="audio" choice="multiple" showInline="true" required="true">
+    <Choice value="古典"/><Choice value="流行"/><Choice value="电子"/><Choice value="民谣"/>
+    <Choice value="摇滚"/><Choice value="爵士"/><Choice value="氛围音乐（Ambient）"/>
+    <Choice value="其他"/><Choice value="不适用"/>
+  </Choices>
+
+  <Header value="一句话依据（只写听到的事实）"/>
+  <TextArea name="reason" toName="audio" rows="2" required="true"
+            placeholder="例如：全程有底噪但未盖过人声；第 3 秒处有一次卡顿"/>
+</View>

@@ -1,0 +1,34 @@
+{
+  "requests": [
+    {
+      "prompt": "Solo piano, slow tempo, sad and melancholic, minor key, sparse arrangement, intimate close-mic recording",
+      "format": "mp3",
+      "bitrate": 128000,
+      "output_file": "music_piano_sad"
+    },
+    {
+      "prompt": "Electronic synthesizer track, upbeat and cheerful, four-on-the-floor drum machine, bright arpeggios, 120 bpm",
+      "format": "mp3",
+      "bitrate": 128000,
+      "output_file": "music_electro_happy"
+    },
+    {
+      "prompt": "Classical string quartet, solemn and dignified, moderate tempo, rich sustained strings, concert hall ambience",
+      "format": "mp3",
+      "bitrate": 128000,
+      "output_file": "music_strings_solemn"
+    },
+    {
+      "prompt": "Folk acoustic guitar, warm and gentle, fingerpicking, relaxed tempo, soft and natural timbre",
+      "format": "mp3",
+      "bitrate": 128000,
+      "output_file": "music_folk_warm"
+    },
+    {
+      "prompt": "Rock band, energetic and aggressive, distorted electric guitars, driving drums, fast tempo",
+      "format": "mp3",
+      "bitrate": 128000,
+      "output_file": "music_rock_intense"
+    }
+  ]
+}

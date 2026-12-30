@@ -1,0 +1,26 @@
+<View>
+  <Header value="第一步：听一遍，找出所有声音事件的起止"/>
+  <Audio name="audio" value="$audio"/>
+
+  <Header value="第二步：先点类别，再在波形上拖出这个事件的片段（允许重叠）"/>
+  <Labels name="events" toName="audio">
+    <Label value="Speech"/>
+    <Label value="Music"/>
+    <Label value="Noise"/>
+    <Label value="Animal"/>
+    <Label value="Other"/>
+  </Labels>
+
+  <View visibleWhen="region-selected">
+    <Header value="这个片段的强度"/>
+    <Choices name="intensity" toName="audio" perRegion="true" choice="single-radio" showInline="true" required="true">
+      <Choice value="弱"/>
+      <Choice value="中"/>
+      <Choice value="强"/>
+    </Choices>
+
+    <Header value="依据（这段是什么声音、凭什么判断）"/>
+    <TextArea name="event_reason" toName="audio" perRegion="true" rows="2" required="true"
+              placeholder="例如：男声说话，语速平稳"/>
+  </View>
+</View>

@@ -1,0 +1,21 @@
+﻿id,类型,风格,情绪设定,来源,关系,备注,原文件
+a01,音乐,电子,欢快,AI 生成（music_electro_happy.mp3）,原始,生成时指定风格与情绪,m_electro_happy.wav
+a02,音乐,民谣,温暖,AI 生成（music_folk_warm.mp3）,原始,生成时指定风格与情绪,m_folk_warm.wav
+a03,音乐,氛围/环境音乐,平静,AI 生成（music_ambient_calm.mp3）,原始,生成时指定风格与情绪,m_ambient_calm.wav
+a04,环境声,不适用,不适用,ESC-50 env_keyboard.wav,原始,事件：键盘打字,env_keyboard.wav
+a05,语音,不适用,不适用,c17_m4.wav,重复,与另一条语音完全相同,sp03.wav
+a06,音乐,古典弦乐,庄重,AI 生成（music_strings_solemn.mp3）,原始,生成时指定风格与情绪,m_strings_solemn.wav
+a07,其他,不适用,不适用,ESC-50 env_1-31482-A-42.wav,原始,事件：警笛,env_1-31482-A-42.wav
+a08,环境声,不适用,不适用,ESC-50 env_1-101296-A-19.wav,原始,事件：雷雨,env_1-101296-A-19.wav
+a09,语音,不适用,不适用,NISQA-LiveTalk c22_f1.wav,原始,真人 MOS 2.79；条件：Mobile phone / loudspeaker,sp02.wav
+a10,语音,不适用,不适用,NISQA-LiveTalk c17_m4.wav,原始,真人 MOS 4.17；条件：Facebook,sp03.wav
+a11,语音,不适用,不适用,NISQA-LiveTalk c15_m3.wav,原始,真人 MOS 2.50；条件：Skype / loudspeaker,sp04.wav
+a12,音乐,古典/钢琴独奏,悲伤,AI 生成（music_piano_sad.mp3）,原始,生成时指定风格与情绪,m_piano_sad.wav
+a13,音乐,爵士,欢快,AI 生成（music_jazz_lively.mp3）,原始,生成时指定风格与情绪,m_jazz_lively.wav
+a14,音乐,古典/钢琴独奏,悲伤,AI 生成（music_piano_sad.mp3）,重复,与另一条音乐完全相同,m_piano_sad.wav
+a15,音乐,流行,欢快,AI 生成（music_pop_bright.mp3）,原始,生成时指定风格与情绪,m_pop_bright.wav
+a16,语音,不适用,不适用,c15_m3.wav,劣化,加白噪声,deg_sp04_noise.wav
+a17,其他,不适用,不适用,ESC-50 env_1-104089-A-22.wav,原始,事件：鼓掌,env_1-104089-A-22.wav
+a18,语音,不适用,不适用,NISQA-LiveTalk c25_f4.wav,原始,真人 MOS 2.12；条件：Inside building (bad reception) / mobile phone,sp01.wav
+a19,音乐,民谣,温暖,AI 生成（music_folk_warm.mp3）,劣化,8 kHz 限带 300–3400 Hz 单声道,deg_folk_bandlimit.wav
+a20,音乐,摇滚,激烈,AI 生成（music_rock_intense.mp3）,原始,生成时指定风格与情绪,m_rock_intense.wav

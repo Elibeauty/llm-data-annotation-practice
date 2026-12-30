@@ -1,0 +1,22 @@
+{
+  "requests": [
+    {
+      "prompt": "Jazz trio, upbeat swing, walking bass, brushed drums, piano improvisation, lively and playful",
+      "format": "mp3",
+      "bitrate": 128000,
+      "output_file": "music_jazz_lively"
+    },
+    {
+      "prompt": "Ambient soundscape, slow evolving pads, calm and spacious, no drums, meditative atmosphere",
+      "format": "mp3",
+      "bitrate": 128000,
+      "output_file": "music_ambient_calm"
+    },
+    {
+      "prompt": "Pop song instrumental, bright and catchy, four-on-the-floor drums, synth bass, energetic and youthful",
+      "format": "mp3",
+      "bitrate": 128000,
+      "output_file": "music_pop_bright"
+    }
+  ]
+}
