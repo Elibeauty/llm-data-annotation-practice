@@ -1,0 +1,22 @@
+<View>
+  <Header value="第一步：完整听一遍，判断这段录音里有几个说话人"/>
+  <Audio name="audio" value="$audio"/>
+
+  <Header value="第二步：先点说话人编号，再到波形上拖出这个人说话的片段（重叠处可分别标两个片段）"/>
+  <Labels name="speaker" toName="audio">
+    <Label value="S1"/>
+    <Label value="S2"/>
+    <Label value="S3"/>
+  </Labels>
+
+  <View visibleWhen="region-selected">
+    <Header value="这个说话人的性别"/>
+    <Choices name="gender" toName="audio" perRegion="true" choice="single-radio" showInline="true" required="true">
+      <Choice value="男"/>
+      <Choice value="女"/>
+    </Choices>
+    <Header value="依据（凭什么判断这是同一个人）"/>
+    <TextArea name="spk_reason" toName="audio" perRegion="true" rows="2" required="true"
+              placeholder="例如：男声，音色偏低沉，语速平稳"/>
+  </View>
+</View>
