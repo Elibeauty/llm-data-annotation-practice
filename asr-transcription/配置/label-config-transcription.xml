@@ -1,0 +1,11 @@
+<View>
+  <Header value="第一步：听三遍（抓大意 → 逐字写 → 校对）"/>
+  <Audio name="audio" value="$audio"/>
+
+  <Header value="第二步：写下你听到的内容（忠实转写）"/>
+  <TextArea name="transcription" toName="audio" rows="3" editable="true" required="true"
+            placeholder="听到什么写什么；听不清的地方写 [听不清]"/>
+
+  <Header value="备注（不确定的地方、笑声咳嗽等非语音事件）"/>
+  <TextArea name="note" toName="audio" rows="2"/>
+</View>
