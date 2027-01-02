@@ -114,6 +114,16 @@
 | 成绩 | 召回/精确 **100%**、边界 **0.20 秒**、ID 一致性 **86% → 100%** |
 | 规范 | speaker v1.0 → v1.1（新增「怎么判断是不是同一个人」） |
 | 详见 | `speaker-diarization/README.md` |
+## 作品七：音频信号测量与体检（signal-measurement）
+
+| 项目 | 内容 |
+|---|---|
+| 素材 | 10 条：语音 6、音乐 2、环境声 2（含 3 条自行劣化 + 2 条项目劣化） |
+| 任务 | 用 ffmpeg / ffprobe 测量客观指标，逐条给出可用性诊断 |
+| 指标 | 采样率 / 位深 / 声道 / 时长、峰值、RMS、Flat factor、I (LUFS)、LRA、True Peak、低频与高频带占比 |
+| 产出 | 指标表 + 逐条诊断 + 4 条横向结论 + 可复用体检脚本 |
+| 详见 | `signal-measurement/README.md` |
+
 ## 规范演进
 
 - `guideline/bbox-v0.md`：阶段一首版，用于第一张图。
@@ -136,6 +146,7 @@ docs/         自学入口手册
 audio-eval/   音频标注与评测项目（规范、质检与复检报告）
 asr-transcription/  语音转写练习（规范、质检与复检报告）
 speaker-diarization/  说话人日志标注（规范、质检与复检报告）
+signal-measurement/  音频信号测量与体检（指标表、诊断、体检脚本）
 ```
 
 ## 说明
